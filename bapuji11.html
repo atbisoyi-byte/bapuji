@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dr. Bapuji Sahoo | Academic Profile</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body{
+      background:#f4f7fb;
+      color:#222;
+      line-height:1.6;
+    }
+
+    header{
+      background:linear-gradient(135deg,#0f172a,#1e3a8a);
+      color:white;
+      padding:40px 20px;
+    }
+
+    .hero{
+      max-width:1200px;
+      margin:auto;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      flex-wrap:wrap;
+      gap:30px;
+    }
+
+    .hero-text{
+      flex:1;
+      min-width:300px;
+    }
+
+    .hero-text h1{
+      font-size:48px;
+      margin-bottom:10px;
+    }
+
+    .hero-text h3{
+      font-weight:400;
+      color:#cbd5e1;
+      margin-bottom:20px;
+    }
+
+    .hero-text p{
+      max-width:700px;
+      color:#e2e8f0;
+      font-size:18px;
+    }
+
+    .photo-box{
+      width:250px;
+      height:250px;
+      background:white;
+      border-radius:20px;
+      overflow:hidden;
+      box-shadow:0 10px 25px rgba(0,0,0,0.25);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+    }
+
+    .photo-box img{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+    }
+
+    nav{
+      background:#ffffff;
+      box-shadow:0 2px 10px rgba(0,0,0,0.08);
+      position:sticky;
+      top:0;
+      z-index:100;
+    }
+
+    nav ul{
+      display:flex;
+      justify-content:center;
+      flex-wrap:wrap;
+      list-style:none;
+    }
+
+    nav ul li{
+      margin:10px 15px;
+    }
+
+    nav ul li a{
+      text-decoration:none;
+      color:#1e3a8a;
+      font-weight:600;
+      transition:0.3s;
+    }
+
+    nav ul li a:hover{
+      color:#0f172a;
+    }
+
+    section{
+      max-width:1100px;
+      margin:50px auto;
+      padding:0 20px;
+    }
+
+    .section-title{
+      font-size:32px;
+      color:#1e3a8a;
+      margin-bottom:20px;
+      border-left:6px solid #1e3a8a;
+      padding-left:12px;
+    }
+
+    .card{
+      background:white;
+      padding:25px;
+      border-radius:15px;
+      box-shadow:0 5px 15px rgba(0,0,0,0.08);
+      margin-bottom:25px;
+    }
+
+    table{
+      width:100%;
+      border-collapse:collapse;
+      overflow:hidden;
+      border-radius:12px;
+    }
+
+    table th{
+      background:#1e3a8a;
+      color:white;
+      padding:15px;
+    }
+
+    table td{
+      padding:14px;
+      border-bottom:1px solid #ddd;
+      text-align:center;
+    }
+
+    table tr:nth-child(even){
+      background:#f8fafc;
+    }
+
+    ul{
+      padding-left:20px;
+    }
+
+    ul li{
+      margin-bottom:15px;
+    }
+
+    footer{
+      background:#0f172a;
+      color:white;
+      text-align:center;
+      padding:20px;
+      margin-top:50px;
+    }
+
+    @media(max-width:768px){
+      .hero{
+        flex-direction:column;
+        text-align:center;
+      }
+
+      .hero-text h1{
+        font-size:36px;
+      }
+
+      table{
+        font-size:14px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="hero">
+
+      <div class="hero-text">
+        <h1>Dr. Bapuji Sahoo</h1>
+        <h3>Applied Mathematics | Computational Fluid Dynamics (CFD)</h3>
+
+        <p>
+          Welcome to my academic profile webpage. 
+          I am currently serving as Assistant Professor at 
+          KIIT University, Odisha, India. My research interests include 
+          Applied Mathematics, Computational Fluid Dynamics, Numerical Methods, 
+          and Scientific Computing.
+        </p>
+      </div>
+
+      <!-- PHOTO AREA -->
+      <div class="photo-box">
+        <!-- Replace profile.jpg with your own image -->
+        <img src="bapuji.jpg" alt="Dr. Bapuji Sahoo">
+      </div>
+
+    </div>
+  </header>
+
+  <!-- NAVIGATION -->
+  <nav>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#research">Research</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <h2 class="section-title">About Me</h2>
+
+    <div class="card">
+      <p>
+        Dr. Bapuji Sahoo is an academician and researcher in the field of 
+        Applied Mathematics with specialization in Computational Fluid Dynamics (CFD). 
+        He completed his Ph.D. from IIT Bhubaneswar and has teaching and research 
+        experience in reputed institutions including KIIT University, VIT-AP University, 
+        IIT Bhubaneswar, and IGIT Sarang.
+      </p>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education">
+    <h2 class="section-title">Educational Qualifications</h2>
+
+    <div class="card">
+      <table>
+        <tr>
+          <th>Qualification</th>
+          <th>Year</th>
+          <th>Specialization</th>
+          <th>Board/University</th>
+          <th>CGPA / %</th>
+        </tr>
+
+        <tr>
+          <td>Matriculation</td>
+          <td>2006</td>
+          <td>All Subjects</td>
+          <td>BSE, Odisha</td>
+          <td>85.33%</td>
+        </tr>
+
+        <tr>
+          <td>Intermediate (+2)</td>
+          <td>2008</td>
+          <td>Science</td>
+          <td>CHSE, Odisha</td>
+          <td>71.50%</td>
+        </tr>
+
+        <tr>
+          <td>B.Sc.</td>
+          <td>2011</td>
+          <td>Mathematics Honours</td>
+          <td>Utkal University</td>
+          <td>62.83%</td>
+        </tr>
+
+        <tr>
+          <td>M.Sc.</td>
+          <td>2014</td>
+          <td>Applied Mathematics</td>
+          <td>IIT Bombay</td>
+          <td>7.84 CGPA</td>
+        </tr>
+
+        <tr>
+          <td>Ph.D.</td>
+          <td>2022</td>
+          <td>Applied Mathematics (CFD)</td>
+          <td>IIT Bhubaneswar</td>
+          <td>-</td>
+        </tr>
+
+      </table>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience">
+    <h2 class="section-title">Professional Experience</h2>
+
+    <div class="card">
+      <ul>
+
+        <li>
+          Working as <strong>Assistant Professor (I)</strong> at 
+          Department of Mathematics, SAS, KIIT University, Odisha, India 
+          from July 2023 to Present.
+        </li>
+
+        <li>
+          Worked as <strong>Assistant Professor Grade-1</strong> at 
+          Department of Mathematics, SAS, VIT-AP University, Andhra Pradesh 
+          from February 2023 to June 2023.
+        </li>
+
+        <li>
+          Worked as <strong>Teaching Assistant</strong> and conducted 
+          problem-solving mathematics classes for B.Tech students at 
+          IIT Bhubaneswar during Ph.D.
+        </li>
+
+        <li>
+          Worked as <strong>Teaching Assistant</strong> and taught 
+          C Programming and MATLAB to M.Sc. Mathematics students in the 
+          Computer Programming Lab at IIT Bhubaneswar during Ph.D.
+        </li>
+
+        <li>
+          Worked as <strong>JRF</strong> under DST Project titled 
+          “Development of Higher Order Compact Scheme to Capture Taylor 
+          Column Phenomena in Rotating Fluids” at IIT Bhubaneswar.
+        </li>
+
+        <li>
+          Worked as <strong>Assistant Professor (Contractual)</strong> 
+          at IGIT Sarang, Odisha from July 2014 to January 2016.
+        </li>
+
+        <li>
+          Attended the <strong>PG Level Workshop</strong> conducted by 
+          NPDE-TCA held at IIT Madras in 2013.
+        </li>
+
+      </ul>
+    </div>
+  </section>
+
+  <!-- RESEARCH -->
+  <section id="research">
+    <h2 class="section-title">Research Interests</h2>
+
+    <div class="card">
+      <ul>
+        <li>Computational Fluid Dynamics (CFD)</li>
+        <li>Applied Mathematics</li>
+        <li>Numerical Methods</li>
+        <li>Scientific Computing</li>
+        <li>Fluid Mechanics</li>
+        <li>Higher Order Compact Schemes</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <h2 class="section-title">Contact</h2>
+
+    <div class="card">
+      <p><strong>Name:</strong> Dr. Bapuji Sahoo</p>
+      <p><strong>Current Position:</strong> Assistant Professor, KIIT University</p>
+      <p><strong>Location:</strong> Odisha, India</p>
+
+      <!-- Add your email here -->
+      <p><strong>Email:</strong> your-email@example.com</p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 Dr. Bapuji Sahoo | Academic Profile Website</p>
+  </footer>
+
+</body>
+</html>
